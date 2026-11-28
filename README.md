@@ -87,6 +87,7 @@ Stanza is a Python natural language analysis package. It contains tools, which c
 * Github Repo with list of polish: word embeddings and language models (Word2vec, fasttext, Glove, Elmo) -  https://github.com/sdadas/polish-nlp-resources
 * [Polish Word Embeddings Review](https://github.com/Ermlab/polish-word-embeddings-review) - Evaluation of polish word embeddings: word2vec, fastext etc. prepared by various research groups. Evaluation is done by words analogy task. 
 * [Polish Sentence Evaluation](https://github.com/sdadas/polish-sentence-evaluation)- contains evaluation of eight sentence representation methods (Word2Vec, GloVe, FastText, ELMo, Flair, BERT, LASER, USE) on five polish linguistic tasks
+* [Modele obsługujące język polski (redAi Lab, 2026)](https://redai.pl/lab/modele-obslugujace-jezyk-polski-rtx-5090/) - evaluation of 150 open-weight LLMs (Gemma, Bielik, Qwen, PLLuM, Llama and others) on 20 Polish tasks, run locally on one RTX 5090. Ranking, all 5 834 answers and judge scores are on [Hugging Face](https://huggingface.co/datasets/redaipl/modele-obslugujace-jezyk-polski-rtx-5090) (CC BY 4.0)
 * [TRAINING ROBERTA FROM SCRATCH - THE MISSING GUIDE](https://zablo.net/blog/post/training-roberta-from-scratch-the-missing-guide-polish-language-model/) - complete user guide for trainning Roberta model with use of Huggingface/Transformers for polish
 
 ## Contribution
